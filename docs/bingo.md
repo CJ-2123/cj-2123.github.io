@@ -3494,7 +3494,7 @@ Based on the original [Ocarina of Time Bingo Generator](https://ootbingo.github.
     "icon": "icons/oot/dark-link.webp"
   },
   {
-    "name": "Defeat all Lizalfos in Dodongo's Cavern",
+    "name": "Defeat all 4 Lizalfos in Dodongo's Cavern",
     "icon": "icons/oot/lizalfos.webp"
   },
   {
@@ -3508,10 +3508,6 @@ Based on the original [Ocarina of Time Bingo Generator](https://ootbingo.github.
   {
     "name": "Defeat Big Octo",
     "icon": "icons/oot/big-octo.webp"
-  },
-  {
-    "name": "Skull Kid Check",
-    "icon": "icons/oot/skull-kid.webp"
   },
   {
     "name": "Defeat a White Wolfos",
@@ -3535,51 +3531,51 @@ Based on the original [Ocarina of Time Bingo Generator](https://ootbingo.github.
   },
   {
     "name": "Zelda's Lullaby",
-    "icon": "icons/oot/lullaby.webp"
+    "icon": "icons/oot/song-zelda.webp"
   },
   {
     "name": "Epona's Song",
-    "icon": "icons/oot/eponas.webp"
+    "icon": "icons/oot/song-epona.webp"
   },
   {
     "name": "Saria's Song",
-    "icon": "icons/oot/sarias.webp"
+    "icon": "icons/oot/song-saria.webp"
   },
   {
     "name": "Sun's Song",
-    "icon": "icons/oot/suns.webp"
+    "icon": "icons/oot/song-sun.webp"
   },
   {
     "name": "Song of Time",
-    "icon": "icons/oot/time.webp"
+    "icon": "icons/oot/song-time.webp"
   },
   {
     "name": "Song of Storms",
-    "icon": "icons/oot/storms.webp"
+    "icon": "icons/oot/song-storms.webp"
   },
   {
     "name": "Minuet of Forest",
-    "icon": "icons/oot/minuet.webp"
+    "icon": "icons/oot/song-minuet.webp"
   },
   {
     "name": "Bolero of Fire",
-    "icon": "icons/oot/bolero.webp"
+    "icon": "icons/oot/song-bolero.webp"
   },
   {
     "name": "Serenade of Water",
-    "icon": "icons/oot/serenade.webp"
+    "icon": "icons/oot/song-serenade.webp"
   },
   {
     "name": "Requiem of Spirit",
-    "icon": "icons/oot/requiem.webp"
+    "icon": "icons/oot/song-requiem.webp"
   },
   {
     "name": "Nocturne of Shadow",
-    "icon": "icons/oot/nocturne.webp"
+    "icon": "icons/oot/song-nocturne.webp"
   },
   {
     "name": "Prelude of Light",
-    "icon": "icons/oot/prelude.webp"
+    "icon": "icons/oot/song-prelude.webp"
   },
   {
     "name": "3 Songs",
@@ -3646,12 +3642,20 @@ Based on the original [Ocarina of Time Bingo Generator](https://ootbingo.github.
     "icon": "icons/oot/boots-2.webp"
   },
   {
-    "name": "2 Shields",
-    "icon": "icons/oot/shields-2.webp"
+    "name": "3 Boots",
+    "icon": "icons/oot/boots-3.webp"
   },
   {
     "name": "Mirror Shield",
     "icon": "icons/oot/mirror-shield.webp"
+  },
+  {
+    "name": "2 Shields",
+    "icon": "icons/oot/shields-2.webp"
+  },
+  {
+    "name": "3 Shields",
+    "icon": "icons/oot/shields-3.webp"
   },
   {
     "name": "3 Swords",
@@ -4117,10 +4121,6 @@ Based on the original [Ocarina of Time Bingo Generator](https://ootbingo.github.
     "icon": "icons/oot/light-arrows.webp"
   },
   {
-    "name": "Hear the dying soldier's warning",
-    "icon": "icons/oot/soldier.webp"
-  },
-  {
     "name": "3 Boss Fights"
   },
   {
@@ -4233,6 +4233,30 @@ Based on the original [Ocarina of Time Bingo Generator](https://ootbingo.github.
   {
     "name": "Defeat all 5 Moblins in the Sacred Forest Meadow Maze",
     "icon": "icons/oot/moblin.webp"
+  },
+  {
+    "name": "6 Silver Rupee Challenges",
+    "icon": "icons/oot/silver-6.webp"
+  },
+  {
+    "name": "Thaw King Zora",
+    "icon": "icons/oot/king-zora-thaw.webp"
+  },
+  {
+    "name": "Spawn or Despawn 3 Time Blocks",
+    "icon": "icons/oot/time-block-3.webp"
+  },
+  {
+    "name": "Win every Shooting Gallery",
+    "icon": "icons/oot/shooting-gallery.webp"
+  },
+  {
+    "name": "Play Saria's Song for Skull Kid, Darunia, and Mido",
+    "icon": "icons/oot/saria-3.webp"
+  },
+  {
+    "name": "Fill the Oasis at Desert Colossus",
+    "icon": "icons/oot/oasis.webp"
   }
 ]
 ```
